@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*_rsa
+*_rsa.*
+known_hosts
+/runs/
+/dist/
+
+# Private dependency inputs, prepared bundles and TV identities
+/inputs/
+/backups/
+/evidence-private/
+authorized_keys
+dropbear_*_host_key
+id_ed25519*
+*.ipk

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "model": "OLED55CX6LA",
+  "firmware": "04.64.00",
+  "homebrew_version": "0.7.3",
+  "homebrew_ipk_sha256": "d10bf3c753551d7c72fb7a92b20fcd2317e502a220ac668ba8e76f6ea78b363c",
+  "dropbear_sha256": "8f5b03abd1075b843eba4b204de380cd30f7cb2940090f7c13276b54aab70f20",
+  "startup_sha256": "3f51cd1a6097979b82b9d8a3e4194ad8cbc5bd9021d75f7a7d5cef570d51e105",
+  "startup_path": "/var/lib/webosbrew/startup.sh",
+  "dropbear_path": "/var/lib/webosbrew/sshd/dropbear",
+  "authorized_keys_path": "/home/root/.ssh/authorized_keys",
+  "activity_name": "org.webosbrew.hbchannel.service.autostart",
+  "qualification": "Historical SSH-only baseline verified after owner power cycle on 2026-10-12; not a snapshot of the current extended startup."
+}

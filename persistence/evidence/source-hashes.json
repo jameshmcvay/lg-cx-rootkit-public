@@ -1,0 +1,16 @@
+{
+  "README.md": "7e1499d1bd393a66d9edc838bd00224a5267d20dd08330057652804fc6a19129",
+  "evidence/after-removal.txt": "5b91bc4b8d19ab5dcfe625beaac600aa18b35d0451f6873127914296a4bce74b",
+  "evidence/check-startup.log": "b5d0bdc22c88eee9a94810cc78bf7bb4caa183a606687dbdccd2b20c21408f83",
+  "evidence/configure-ssh.log": "93a2168fbf8a725d3233d52a91052a24cc026186c81dacb98e72bde24e57e3ce",
+  "evidence/password-auth-check.txt": "70fd5d40b7088b7e6364c0262dec273f1098086dc2e0162a5be5c1a3d3528b4e",
+  "evidence/persistent-activity.json": "217a7067f06fcaf5dee06b40a1c4710b917d8dbdaeb315b5d94c371aa75e93ea",
+  "evidence/post-power-cycle-activity.json": "4f136f5ea45d7c159c1481d9eccd797a104c7060a492495ebf21986895d447ae",
+  "evidence/post-power-cycle-auth.txt": "70fd5d40b7088b7e6364c0262dec273f1098086dc2e0162a5be5c1a3d3528b4e",
+  "evidence/post-power-cycle-ports.json": "a3944babfefe078fbe97e556853a3b17790dff512159b534b5652823646219a7",
+  "evidence/post-power-cycle.txt": "ed894f0c7bedf0bc1ebfd72ec71cfcd33c18d132d0aa218be7b3f507fd56fc96",
+  "evidence/registerActivity.json": "c00c32f1a36bc7a5be098d188dd4f87669c7a609a7ef61b806a565a4cdc3ab2e",
+  "evidence/remove-devmode.log": "ba4eb8e2e24854f386117c6d5edfc1842e74273d1269ba369934522cf07426c5",
+  "evidence/verification.json": "f0845592655e6d963d741410d2ced55df357d43aee98b3057d844fae0b42aede",
+  "startup.sh": "3f51cd1a6097979b82b9d8a3e4194ad8cbc5bd9021d75f7a7d5cef570d51e105"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "source_repository": "jameshmcvay/lg-cx-rootkit",
+  "source_commit": "4b2992990cf1c9c34d4a7595f47d772ea6d30f22",
+  "export_type": "fresh-history-local-staging",
+  "source_file_hashes": {
+    ".github/workflows/check.yml": "b0411dd3a6a190207ba366bf3b884cbeb2248066def95371e6c975a10b9d9ead",
+    ".gitignore": "fcc5df8e28de74f2ac026cb855e43d43bb974cb2db8e1a3d878cad92dd0395dc",
+    "LICENSE": "ae04d7df6b6297e87191dd2916087f9a4b635a855b387c532f4281399ee1e7fb",
+    "NOTICE.md": "788f3f31425617010b2be9ccef37d3b1edba52b1e767b6499d68bdce6086456c",
+    "README.md": "2458528cf744038f55fc40bb9dc683c3fcf8115db54bd4306b8be5a63653cfcd",
+    "docs/PERSISTENCE-RECOVERY.md": "1c02e1e3f40fc1863012b4c83ad86c18f188e68a0a67f961248fa30b1eab801d",
+    "docs/PERSISTENCE-VALIDATION.md": "17ff9e866bfbd3a5cd7ae60c2b1708a02574680dd42f337ae7bfed4c2b17e2ec",
+    "docs/PERSISTENCE.md": "7838dd79d5e907cfa2e2ab79cea2d30d800f4e2a4f5ceeb3e8014c225c836bcb",
+    "docs/PROVENANCE.md": "4880da2e7ee1ea19dfab804b7d738cc948328384592d78339f8006eb19c8bdca",
+    "docs/SAFETY.md": "2acba7f3be95e1e8ff6d3b16abb174f4682319e2d0317b94e9277efdc021e423",
+    "docs/VALIDATION.md": "c5646bf94082a33fbb0aa6ed6dc632db0ad7403b8d5f57fb38490656092ce567",
+    "persistence/README.md": "6fa56602071bcb99b86e9f8109cb9b08730662cb15abe4269df0562026995d98",
+    "persistence/baseline.json": "0a20f4251cd8ea9aba493c530d80751ddbbd2e8ff5e14df99629b4d8b06ebb96",
+    "persistence/evidence/source-hashes.json": "2a57cc0dd09b3c8d0e75896a23e152c71a14d07deea9f3175f76378332edab3f",
+    "persistence/prepare.py": "001742486f6cffe3203f12b95c8293b16958b241d9ad0bddb3f3e34a30520637",
+    "persistence/startup.sh": "3f51cd1a6097979b82b9d8a3e4194ad8cbc5bd9021d75f7a7d5cef570d51e105",
+    "rootkit.py": "b38eaa7112011a9e8b17240351c22ff982df8ce64843b46b36a5ae1b02977791",
+    "tests/test_persistence.py": "414fa4d9fa03f115125ca071bfc3aa9cf03269927ca287da05e98b6c92c34810",
+    "tests/test_rootkit.py": "a9c985488295674e183c5f4124c91e0d4f0d898cfcb37405b46476f8e8a53d7c",
+    "tests/test_worker.py": "88c91a7a697d41a9f81cf5beac0df8551b8f5921e09240392ed083158f774fb3",
+    "tv/root_worker.py": "4a8ae02f5e692d18483c8d84b9ad586ddf81025c493a7c2c83c836cbd1f9f456"
+  },
+  "not_a_release": true,
+  "private_history_copied": false
+}

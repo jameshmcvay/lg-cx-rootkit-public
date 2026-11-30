@@ -1,0 +1,137 @@
+{
+  ".github/workflows/check.yml": {
+    "sha256": "dbb7dffdc2e1dd078ad155c567066fbb4e238b44d99fa55cd7501932b0d15731",
+    "bytes": 578,
+    "executable": false
+  },
+  ".gitignore": {
+    "sha256": "fcc5df8e28de74f2ac026cb855e43d43bb974cb2db8e1a3d878cad92dd0395dc",
+    "bytes": 250,
+    "executable": false
+  },
+  "EXPORT-FILES.json": {
+    "sha256": "1d1a2752a8ddfc43c7c3794fd01d0bff417d6325502ecc5b7c5b4bb10e434c66",
+    "bytes": 3477,
+    "executable": false
+  },
+  "LICENSE": {
+    "sha256": "ae04d7df6b6297e87191dd2916087f9a4b635a855b387c532f4281399ee1e7fb",
+    "bytes": 1068,
+    "executable": false
+  },
+  "NOTICE.md": {
+    "sha256": "788f3f31425617010b2be9ccef37d3b1edba52b1e767b6499d68bdce6086456c",
+    "bytes": 590,
+    "executable": false
+  },
+  "PUBLIC-EXPORT.md": {
+    "sha256": "09d7a8eb381231c735c2a584dc19fcaaab6557a2598d35a2d68c409a257393f5",
+    "bytes": 2232,
+    "executable": false
+  },
+  "PUBLICATION-SNAPSHOT.md": {
+    "sha256": "61670f2dd33cdf89fc3f192c0d7391e77df78259de6387cc7cea68e733778173",
+    "bytes": 977,
+    "executable": false
+  },
+  "README.md": {
+    "sha256": "66a23f9a3507d7e3f9a310213ba46b1bb991fef90b410c291d51bcfbb3086935",
+    "bytes": 7552,
+    "executable": false
+  },
+  "SOURCE-PROVENANCE.json": {
+    "sha256": "b1842fdc5e96a8467712744e1e695e0a0e4239bf91bf098251201f8acc0621ae",
+    "bytes": 2278,
+    "executable": false
+  },
+  "docs/DEPENDENCIES.md": {
+    "sha256": "890a69f31d37580c64d7095c7eacc813879a97b3e034f366995f9874877b54d8",
+    "bytes": 2373,
+    "executable": false
+  },
+  "docs/PERSISTENCE-RECOVERY.md": {
+    "sha256": "f627b6f489b66dd188e4ff9e70c08df214eef6cf8efe92bd762b681130ec6c4a",
+    "bytes": 3367,
+    "executable": false
+  },
+  "docs/PERSISTENCE-VALIDATION.md": {
+    "sha256": "17ff9e866bfbd3a5cd7ae60c2b1708a02574680dd42f337ae7bfed4c2b17e2ec",
+    "bytes": 3103,
+    "executable": false
+  },
+  "docs/PERSISTENCE.md": {
+    "sha256": "4ff3c72184d47d6ee21b48e876ae09a9a8cbd1a324b49a731eff7259465f3060",
+    "bytes": 6726,
+    "executable": false
+  },
+  "docs/PROVENANCE.md": {
+    "sha256": "4880da2e7ee1ea19dfab804b7d738cc948328384592d78339f8006eb19c8bdca",
+    "bytes": 2330,
+    "executable": false
+  },
+  "docs/SAFETY.md": {
+    "sha256": "2acba7f3be95e1e8ff6d3b16abb174f4682319e2d0317b94e9277efdc021e423",
+    "bytes": 4492,
+    "executable": false
+  },
+  "docs/VALIDATION.md": {
+    "sha256": "c5646bf94082a33fbb0aa6ed6dc632db0ad7403b8d5f57fb38490656092ce567",
+    "bytes": 5777,
+    "executable": false
+  },
+  "persistence/README.md": {
+    "sha256": "a89baa36f0b188135ca34558a06481fd266a812dd0d6aa15f5919976d2e0840f",
+    "bytes": 2599,
+    "executable": false
+  },
+  "persistence/baseline.json": {
+    "sha256": "0a20f4251cd8ea9aba493c530d80751ddbbd2e8ff5e14df99629b4d8b06ebb96",
+    "bytes": 749,
+    "executable": false
+  },
+  "persistence/evidence/source-hashes.json": {
+    "sha256": "2a57cc0dd09b3c8d0e75896a23e152c71a14d07deea9f3175f76378332edab3f",
+    "bytes": 1422,
+    "executable": false
+  },
+  "persistence/prepare.py": {
+    "sha256": "639624e5f993650c3ecf7c39b99470b774c571355bfe63b63672e2adbcbd0e1e",
+    "bytes": 7328,
+    "executable": false
+  },
+  "persistence/startup.sh": {
+    "sha256": "3f51cd1a6097979b82b9d8a3e4194ad8cbc5bd9021d75f7a7d5cef570d51e105",
+    "bytes": 1326,
+    "executable": false
+  },
+  "rootkit.py": {
+    "sha256": "b38eaa7112011a9e8b17240351c22ff982df8ce64843b46b36a5ae1b02977791",
+    "bytes": 5607,
+    "executable": false
+  },
+  "tests/test_dependency_input.py": {
+    "sha256": "025517a4a384703e6c3eab2727068c1b2dbc08d8686524b795e8dfe683c017c6",
+    "bytes": 3137,
+    "executable": false
+  },
+  "tests/test_persistence.py": {
+    "sha256": "73185a0cfa0f1356a0f34b70b6ea25bc047127038332032ff3f94a26ed71c0ba",
+    "bytes": 6520,
+    "executable": false
+  },
+  "tests/test_rootkit.py": {
+    "sha256": "a9c985488295674e183c5f4124c91e0d4f0d898cfcb37405b46476f8e8a53d7c",
+    "bytes": 5473,
+    "executable": false
+  },
+  "tests/test_worker.py": {
+    "sha256": "88c91a7a697d41a9f81cf5beac0df8551b8f5921e09240392ed083158f774fb3",
+    "bytes": 12613,
+    "executable": false
+  },
+  "tv/root_worker.py": {
+    "sha256": "4a8ae02f5e692d18483c8d84b9ad586ddf81025c493a7c2c83c836cbd1f9f456",
+    "bytes": 14036,
+    "executable": false
+  }
+}
