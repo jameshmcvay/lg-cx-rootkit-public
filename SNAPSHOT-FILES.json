@@ -25,18 +25,18 @@
     "executable": false
   },
   "PUBLIC-EXPORT.md": {
-    "sha256": "09d7a8eb381231c735c2a584dc19fcaaab6557a2598d35a2d68c409a257393f5",
-    "bytes": 2232,
+    "sha256": "788e722afb2ca59e5cf16858126ecbd67e84e963d1ddc692b4629b36b4e8bbdb",
+    "bytes": 2382,
     "executable": false
   },
   "PUBLICATION-SNAPSHOT.md": {
-    "sha256": "61670f2dd33cdf89fc3f192c0d7391e77df78259de6387cc7cea68e733778173",
-    "bytes": 977,
+    "sha256": "cf451ed9923a62749ca8b38292ceb8675e931bf89f5e17e0934c55287bbaf176",
+    "bytes": 1151,
     "executable": false
   },
   "README.md": {
-    "sha256": "66a23f9a3507d7e3f9a310213ba46b1bb991fef90b410c291d51bcfbb3086935",
-    "bytes": 7552,
+    "sha256": "2351bc5234bb6d9a0cfa78364d8a0cd1b896343a193a8b25f828b483ace8366b",
+    "bytes": 7551,
     "executable": false
   },
   "SOURCE-PROVENANCE.json": {

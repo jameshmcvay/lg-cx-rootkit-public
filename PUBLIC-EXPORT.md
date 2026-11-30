@@ -1,9 +1,11 @@
-# Local public rootkit staging — not a release
+# Public rootkit source — not a binary release
 
 Fresh source snapshot from private rootkit commit
 `4b2992990cf1c9c34d4a7595f47d772ea6d30f22`. No private history, ignored inputs,
 firmware, SSH keys, raw recovery logs or prebuilt packages were copied. There is
-no remote. The offline CI job is disabled pending publication review.
+now a public source destination at
+[lg-cx-rootkit-public](https://github.com/jameshmcvay/lg-cx-rootkit-public). GitHub Actions and the offline CI job
+remain disabled; publication does not enable automation.
 
 Original MIT licence, notices, source attribution, dependency pins and historical
 validation boundaries are retained. The root worker and SSH startup are unchanged.
@@ -27,9 +29,9 @@ synthetic public-key fixture, verifies the bundle receipt and startup hash, and 
 executes its contents. These are not new TV, root-exploit or provisioning tests.
 The preparer remains a staging aid, not a fresh-install or full-uninstall automation.
 
-Before publication: review this concrete export, select the public repository name,
-and update public cross-links after creation. Keep the private original and recovery
-backups. Do not flip their visibility or copy their ignored files. The recorded
+The owner approved source publication on 30 November 2026. Private originals and
+recovery backups remain separate; their visibility was not changed and their ignored
+files were not copied. No TV access or installation was performed for publication. The recorded
 firmware/model scope and remaining provisioning/recovery limitations still apply.
 
 The fresh publication candidate and its current file manifest are described in

@@ -1,4 +1,4 @@
-> **Local public staging export — not published.** No remote is configured.
+> **Public source only — not an automatic installer or a binary release.**
 > See [PUBLIC-EXPORT.md](PUBLIC-EXPORT.md) for scope and validation.
 
 # lg-cx-rootkit
